@@ -95,7 +95,7 @@ Below is the official provider schema used for agent discovery.
   ]
 {
 
----
+...
 
 📬 Contact & Support
 
