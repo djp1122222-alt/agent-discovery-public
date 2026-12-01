@@ -53,6 +53,24 @@
           }
         ]
       }
+    },
+    {
+      "id": "vic-ai-visibility-audit",
+      "name": "Instant Website AI Visibility Scanner",
+      "description": "Free instant AI visibility and GEO audit with downloadable HTML report",
+      "endpoint": "https://geo-scan-rose.vercel.app",
+      "capabilities": ["free_score", "html_download"],
+      "free_endpoint": "/",
+      "pricing": {
+        "model": "free",
+        "tiers": [
+          {
+            "name": "Free AI Visibility Scan",
+            "price": 0,
+            "currency": "GBP"
+          }
+        ]
+      }
     }
   ]
-{
+}
