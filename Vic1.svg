@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 745 745" width="745" height="745" role="img" aria-label="VIC logo">
+  <defs>
+    <linearGradient id="vic-tube-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#185b70" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#114050" stop-opacity="0.72" />
+    </linearGradient>
+    <linearGradient id="vic-core-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bff0fc" />
+      <stop offset="55%" stop-color="#80e1f9" />
+      <stop offset="100%" stop-color="#58d8f7" />
+    </linearGradient>
+  </defs>
+  <g id="vic-wordmark" transform="translate(0 161)">
+    <!-- Translucent dark-cyan interior tube fill -->
+    <g fill="url(#vic-tube-fill)" stroke="none">
+      <path d="M 30 24 H 86 L 139 296 L 192 24 H 248 L 170.5 404 H 107.5 Z" />
+      <path d="M 335 19 H 401.5 V 413 H 335 Z" />
+      <path d="M 715 165 H 638 V 128 C 638 93 624 78 600.5 78 C 577 78 563 93 563 128 V 309 C 563 344 577 359 600.5 359 C 624 359 638 344 638 309 V 266 H 715 V 298 C 715 381 674 418 596 418 C 518 418 477 381 477 298 V 139 C 477 56 518 19 596 19 C 674 19 715 56 715 139 Z" />
+    </g>
+    <!-- Crisp luminous ice-cyan inner tube core -->
+    <g fill="none" stroke="url(#vic-core-stroke)" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M 30 24 H 86 L 139 296 L 192 24 H 248 L 170.5 404 H 107.5 Z" />
+      <path d="M 335 19 H 401.5 V 413 H 335 Z" />
+      <path d="M 715 165 H 638 V 128 C 638 93 624 78 600.5 78 C 577 78 563 93 563 128 V 309 C 563 344 577 359 600.5 359 C 624 359 638 344 638 309 V 266 H 715 V 298 C 715 381 674 418 596 418 C 518 418 477 381 477 298 V 139 C 477 56 518 19 596 19 C 674 19 715 56 715 139 Z" />
+    </g>
+  </g>
+</svg>
