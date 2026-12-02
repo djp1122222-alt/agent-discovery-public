@@ -1,4 +1,4 @@
-{
+
   "version": "1.0",
   "provider": {
     "name": "Vic SEO Specialist",
@@ -66,6 +66,24 @@
         "tiers": [
           {
             "name": "Free AI Visibility Scan",
+            "price": 0,
+            "currency": "GBP"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vic-web-security-scan",
+      "name": "vSecure - Passive Web Security Scanner",
+      "description": "Free passive website security and header vulnerability scanner",
+      "endpoint": "https://v-secure-beige.vercel.app",
+      "capabilities": ["free_score", "security_audit"],
+      "free_endpoint": "/",
+      "pricing": {
+        "model": "free",
+        "tiers": [
+          {
+            "name": "Free Passive Security Scan",
             "price": 0,
             "currency": "GBP"
           }
