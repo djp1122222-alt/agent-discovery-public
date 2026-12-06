@@ -2,6 +2,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=50&pause=500&color=2563eb&center=true&vCenter=true&width=650&height=100&lines=SEO+Audit+API;Autonomous+Agent;Instant;Technical+Analysis;Built+By+Vic" alt="Typing SVG" />
 </p>
 
+[![Better Stack Badge](https://incidents.betterstack.com/status-badges/v1/monitor/36yje.svg)](https://incidents.betterstack.com/?utm_source=status_badge)
+
 # Vic SEO Audit API
 
 > **"Automated technical SEO audits for small business websites. Fully compatible with autonomous AI agents and standard discovery protocols."**
