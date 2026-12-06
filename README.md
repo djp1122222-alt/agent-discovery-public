@@ -6,7 +6,7 @@
 
 # Vic SEO Audit API
 
-> **"Automated technical SEO audits for small business websites. Fully compatible with autonomous AI agents and standard discovery protocols."**
+> **"Automated technical SEO audits for business websites. Fully compatible with autonomous AI agents and standard discovery protocols."**
 
 This repository contains the public discovery files (`agi.json` and `agent.json`) for the Vic SEO Specialist API, allowing external AI agents to discover, understand, and interact with the SEO Audit service.
 
