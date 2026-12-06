@@ -38,7 +38,7 @@ This repository contains the public discovery files (`agi.json` and `agent.json`
 Below is the official provider schema used for agent discovery.
 
 ```json
-{
+
   "version": "1.0",
   "provider": {
     "name": "Vic SEO Specialist",
@@ -75,7 +75,7 @@ Below is the official provider schema used for agent discovery.
           "type": "gumroad",
           "currency": "GBP",
           "amount": 19.99,
-          "link": "https://djpioneer45.gumroad.com/l/vicseoaudit"
+          "link": "https://fixseo.gumroad.com/l/vicseoaudit"
         }
       ],
       "pricing": {
@@ -87,15 +87,51 @@ Below is the official provider schema used for agent discovery.
             "currency": "GBP"
           },
           {
-            "name": "Full Audit + Guide",
+            "name": "Full SEO Audit + Guide",
             "price": 19.99,
+            "currency": "GBP"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vic-ai-visibility-audit",
+      "name": "Instant Website AI Visibility Scanner",
+      "description": "Free instant AI visibility and GEO audit with downloadable HTML report",
+      "endpoint": "https://geo-scan-rose.vercel.app",
+      "capabilities": ["free_score", "html_download"],
+      "free_endpoint": "/",
+      "pricing": {
+        "model": "free",
+        "tiers": [
+          {
+            "name": "Free AI Visibility Scan",
+            "price": 0,
+            "currency": "GBP"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vic-web-security-scan",
+      "name": "vSecure - Passive Web Security Scanner",
+      "description": "Free passive website security and header vulnerability scanner",
+      "endpoint": "https://v-secure-beige.vercel.app",
+      "capabilities": ["free_score", "security_audit"],
+      "free_endpoint": "/",
+      "pricing": {
+        "model": "free",
+        "tiers": [
+          {
+            "name": "Free Passive Security Scan",
+            "price": 0,
             "currency": "GBP"
           }
         ]
       }
     }
   ]
-{
+}
 
 ...
 
