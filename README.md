@@ -63,7 +63,7 @@ Below is the official provider schema used for agent discovery.
         {
           "type": "stripe_link_wallet",
           "currency": "GBP",
-          "amount": 19.99
+          "amount": 9.99
         },
         {
           "type": "gumroad",
@@ -74,7 +74,7 @@ Below is the official provider schema used for agent discovery.
         {
           "type": "gumroad",
           "currency": "GBP",
-          "amount": 19.99,
+          "amount": 9.99,
           "link": "https://fixseo.gumroad.com/l/vicseoaudit"
         }
       ],
@@ -88,7 +88,7 @@ Below is the official provider schema used for agent discovery.
           },
           {
             "name": "Full SEO Audit + Guide",
-            "price": 19.99,
+            "price": 9.99,
             "currency": "GBP"
           }
         ]
